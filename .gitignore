@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+*.txt
+!notes/invented_notes.txt
+!llm/prompt.txt
+!requirements.txt

@@ -1,0 +1,27 @@
+note,text,label,meaning
+1,three days,DATE,Absolute or relative dates or periods
+1,34-year-old,DATE,Absolute or relative dates or periods
+1,acetaminophen,GPE,"Countries, cities, states"
+1,the next morning,TIME,Times smaller than a day
+1,8/10,CARDINAL,Numerals that do not fall under another type
+1,2/10,CARDINAL,Numerals that do not fall under another type
+1,Sumatriptan,NORP,Nationalities or religious or political groups
+1,two weeks,DATE,Absolute or relative dates or periods
+2,58-year-old,DATE,Absolute or relative dates or periods
+2,CT,ORG,"Companies, agencies, institutions, etc."
+2,Nimodipine,GPE,"Countries, cities, states"
+2,acetaminophen,GPE,"Countries, cities, states"
+2,one week,DATE,Absolute or relative dates or periods
+3,41-year-old,DATE,Absolute or relative dates or periods
+3,2,CARDINAL,Numerals that do not fall under another type
+3,daily,DATE,Absolute or relative dates or periods
+3,a month,DATE,Absolute or relative dates or periods
+3,every day,DATE,Absolute or relative dates or periods
+3,night,TIME,Times smaller than a day
+3,ten days,DATE,Absolute or relative dates or periods
+4,22-year-old,DATE,Absolute or relative dates or periods
+4,two days,DATE,Absolute or relative dates or periods
+4,this morning,TIME,Times smaller than a day
+4,Lumbar,GPE,"Countries, cities, states"
+4,day three,DATE,Absolute or relative dates or periods
+4,one week,DATE,Absolute or relative dates or periods

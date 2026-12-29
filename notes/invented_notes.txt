@@ -1,0 +1,27 @@
+DISCHARGE SUMMARY (INVENTED)
+Chief complaint: Headache and nausea for three days.
+History: 34-year-old woman with a history of migraine who came to the emergency department with a throbbing headache on the left side, nausea, and dizziness on standing. She denies fever and neck stiffness. Her mother has epilepsy. She took ibuprofen at home without relief.
+Hospital course: CT of the head showed no hemorrhage. She was given IV fluids, metoclopramide, and acetaminophen. By the next morning her headache had improved from 8/10 to 2/10.
+Discharge medications: Sumatriptan as needed. Stop ibuprofen because of a history of gastritis.
+Follow up: Neurology clinic in two weeks.
+===
+DISCHARGE SUMMARY (INVENTED)
+Chief complaint: Worst headache of her life.
+History: 58-year-old woman with hypertension who had a sudden severe headache while gardening, followed by vomiting. No loss of consciousness. She takes lisinopril.
+Hospital course: CT showed a subarachnoid hemorrhage. She was admitted to intensive care and started on nimodipine. Blood pressure was controlled with labetalol.
+Discharge medications: Nimodipine, lisinopril, and acetaminophen as needed.
+Follow up: Neurosurgery clinic in one week.
+===
+DISCHARGE SUMMARY (INVENTED)
+Chief complaint: Headache with blurred vision.
+History: 41-year-old man with type 2 diabetes and daily headaches for a month, now with blurred vision. He denies weakness. He has been taking acetaminophen every day.
+Hospital course: MRI was normal. Eye exam showed no papilledema. The team suspected medication overuse headache and stopped the daily acetaminophen.
+Discharge medications: Metformin and amitriptyline at night.
+Follow up: Primary care in ten days.
+===
+DISCHARGE SUMMARY (INVENTED)
+Chief complaint: Headache, fever, and confusion.
+History: 22-year-old student with two days of fever, headache, and neck stiffness, and confusion since this morning. No seizures.
+Hospital course: Lumbar puncture was consistent with bacterial meningitis. Treated with ceftriaxone, vancomycin, and dexamethasone. Confusion cleared by day three.
+Discharge medications: None. Completed ceftriaxone in hospital.
+Follow up: Student health in one week.

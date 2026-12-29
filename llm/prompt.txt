@@ -1,0 +1,4 @@
+Extract all medical entities (symptoms, diseases, medications) from this clinical note.
+For each one, give the exact words from the note, the type, and one status:
+present, denied, family history, stopped.
+Return JSON: [{"text": "...", "type": "symptom|disease|medication", "status": "..."}]

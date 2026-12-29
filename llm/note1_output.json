@@ -1,0 +1,15 @@
+[
+ {"text": "headache", "type": "symptom", "status": "present"},
+ {"text": "nausea", "type": "symptom", "status": "present"},
+ {"text": "dizziness", "type": "symptom", "status": "present"},
+ {"text": "fever", "type": "symptom", "status": "denied"},
+ {"text": "neck stiffness", "type": "symptom", "status": "denied"},
+ {"text": "migraine", "type": "disease", "status": "present"},
+ {"text": "epilepsy", "type": "disease", "status": "family history"},
+ {"text": "hemorrhage", "type": "disease", "status": "denied"},
+ {"text": "gastritis", "type": "disease", "status": "present"},
+ {"text": "metoclopramide", "type": "medication", "status": "present"},
+ {"text": "acetaminophen", "type": "medication", "status": "present"},
+ {"text": "Sumatriptan", "type": "medication", "status": "present"},
+ {"text": "ibuprofen", "type": "medication", "status": "stopped"}
+]
